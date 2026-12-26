@@ -1,11 +1,11 @@
 ﻿抓取时间,排名,艺人姓名,实时获赞数,距离上一名,粉丝数,点赞一次,点赞两次,点赞三次,错误信息
-2026-12-27 00:06:59,1,王橹杰,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,2,杨博文,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,3,左奇函,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,4,陈浚铭,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,5,张桂源,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,6,张函瑞,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,7,张奕然,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,8,李煜东,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,9,陈思罕,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
-2026-12-27 00:06:59,10,陈奕恒,,,,,,,"HTTPSConnectionPool(host='api.xunyee.cn', port=443): Read timed out. (read timeout=15)"
+2026-12-27 03:48:29,1,王橹杰,257,,48299,15,4,78,
+2026-12-27 03:48:29,2,陈奕恒,169,88,41980,21,2,48,
+2026-12-27 03:48:29,3,左奇函,152,17,32695,19,2,43,
+2026-12-27 03:48:29,4,张奕然,119,33,16275,8,3,35,
+2026-12-27 03:48:29,5,李煜东,107,12,18579,8,0,33,
+2026-12-27 03:48:29,6,陈浚铭,96,11,42897,13,1,27,
+2026-12-27 03:48:29,7,张桂源,86,10,60103,18,1,22,
+2026-12-27 03:48:29,8,陈思罕,70,16,20455,10,3,18,
+2026-12-27 03:48:29,9,杨博文,67,3,74081,16,0,17,
+2026-12-27 03:48:29,10,张函瑞,39,28,33948,4,1,11,
